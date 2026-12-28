@@ -2,79 +2,116 @@
 
 # BodyForge · 智能身材管理平台
 
-[▶ 看完整产品演示 · 5 分 09 秒](https://www.bilibili.com/video/BV14x1Zz6E7V/)
+[观看产品演示 · 5 分 09 秒](https://www.bilibili.com/video/BV14x1Zz6E7V/)　·　[每日打卡](#每日打卡)　·　[数据回顾](#数据回顾)　·　[健康助手](#健康助手)　·　[社区交流](#社区交流)
 
-## 午休只剩十分钟，你愿意把餐盘里的十样食物逐个录进去吗？
+中午在食堂吃了一份套餐，拍张照，估算一下热量。到了周末，想知道这周离目标还有多远，一张午餐照片就回答不了这个问题了。最近哪几天运动了？睡眠记录完整吗？体重变化和自己的计划一致吗？
 
-在三食堂点了一份套餐。拍照发给朋友，只需要几秒。想把它记进饮食日记，却要先搜白米饭、估算克数，再回忆南瓜和红薯各吃了多少。等到晚上有空，连午饭吃了什么都快忘了。
+BodyForge 把这些问题放在同一个平台里。用户可以设定目标体重，记录饮食、运动和睡眠，隔一段时间再对照数据，决定接下来要调整哪一项习惯。
 
-**如果用户已经愿意拍照，这张照片能帮他省掉哪些操作？** BodyForge 从一顿饭入手，让用户用照片估算热量、选择是否记账，再把当天的饮食和运动、睡眠放到一起回顾。
+## 平台首页
 
-![午餐照片与十项食物估算明细](assets/bodyforge/meal.jpg)
+首页上方是每日打卡、社区互动、数据统计和提醒与推荐。下方并排放着健康助手和食物识别。刚拍完照的用户可以直接上传图片，想回顾最近记录的人可以从这里进入统计页。
 
-这份餐盘的识别结果是 **690 千卡**。右边列出了十项估算，其中白米饭约 150 克、240 千卡。看见这行明细，用户就能问出一个总数回答不了的问题。“如果我只吃了一半米饭呢？”
+[![平台首页 · 常用功能与 AI 服务](assets/bodyforge/original/home.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/home.png)
 
-## 产品方案 · 让用户决定要记到多细
+*平台首页 · 常用功能与 AI 服务*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/home.png)
 
-| 用户此刻想做什么 | 产品提供的选择 |
+## 从个人目标开始
+
+个人中心把身高、当前体重、目标体重和 BMI 放在一起。截图中的演示账号当前体重为 64 千克，目标为 60 千克。两者相差 4 千克。要了解这段时间发生了什么，还需要回看每天的记录。
+
+这里也能编辑个人资料、查看近期发布的帖子。下文用不同演示账号展示功能，各页数据分别解读。
+
+[![个人中心 · 身体指标、目标体重与近期发帖](assets/bodyforge/original/profile.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/profile.png)
+
+*个人中心 · 身体指标、目标体重与近期发帖*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/profile.png)
+
+## 每日打卡
+
+### 饮食记录可以从照片开始
+
+一份套餐里有米饭、肉和几种配菜，逐项搜索还要估算份量。上传照片后，用户可以选择是否将识别结果同步保存为饮食打卡。只想了解热量时，取消勾选即可。
+
+[![食物识别 · 上传照片与同步保存选项](assets/bodyforge/original/input.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/input.png)
+
+*食物识别 · 上传照片与同步保存选项*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/input.png)
+
+这份套餐的估算值是 690 千卡。明细里，白米饭约 150 克，约占 240 千卡。如果只吃了半份米饭，按同一份估算，实际摄入就可能少约 120 千卡。分项展示让用户知道总数是怎么算出来的，也能发现照片和实际进食量之间的差别。
+
+[![识别结果 · 食物种类、估计份量和热量明细](assets/bodyforge/original/meal.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/meal.png)
+
+*识别结果 · 食物种类、估计份量和热量明细*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/meal.png)
+
+### 今天还有哪项没记？
+
+打卡页把运动、饮食和睡眠分开。每张卡片都显示当天状态、连续天数和累计天数。图中运动和睡眠已经记录，饮食一栏仍待打卡。用户可以补上遗漏的记录，也可以在下方查看今天已经填写的内容。
+
+[![打卡概览 · 三类记录与今日明细](assets/bodyforge/original/tasks.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/tasks.png)
+
+*打卡概览 · 三类记录与今日明细*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/tasks.png)
+
+连续天数能告诉用户坚持了多久，日历则能看出中断发生在哪一天。比如想知道上周末是否记录过运动，可以直接找到周六和周日，对照日期下方的图标查看。
+
+[![打卡日历 · 按月查看运动、饮食和睡眠记录](assets/bodyforge/original/calendar.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/calendar.png)
+
+*打卡日历 · 按月查看运动、饮食和睡眠记录*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/calendar.png)
+
+## 数据回顾
+
+### 这周记录得怎么样？
+
+统计页将体重、BMI、连续打卡天数和热量放在顶部。下方的两张图分别展示各类打卡的占比，以及发帖、评论和点赞等社区活动。图里运动和睡眠各占一半，表示两类记录次数相同，不能据此推断两项活动花费的时间相同。
+
+[![统计概览 · 身体指标、打卡分布与社区互动](assets/bodyforge/original/stats.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/stats.png)
+
+*统计概览 · 身体指标、打卡分布与社区互动*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/stats.png)
+
+### 体重离目标还有多远？
+
+继续往下看，可以对照本周和本月的打卡进度、体重记录与 BMI 参考区间。图中只有一条体重记录，适合作为起点。等积累了多次测量，再结合相近条件下的记录看变化，能减少单日波动对判断的影响。
+
+[![统计详情 · 阶段进度、BMI 参考与体重记录](assets/bodyforge/original/review.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/review.png)
+
+*统计详情 · 阶段进度、BMI 参考与体重记录*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/review.png)
+
+## 健康助手
+
+看完数据，用户可能还想知道下一步怎么安排。助手提供健康评估、饮食和运动建议等快捷入口，也支持直接输入问题。侧栏显示当前账号的身体数据，提问前可以先核对资料。
+
+[![健康助手 · 快捷提问和个人资料](assets/bodyforge/original/assistant.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
+
+*健康助手 · 快捷提问和个人资料*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
+
+下面是另一个演示账号的问答。用户提出健康问题，助手结合页面中的身高、体重和 BMI，先提醒用户关注偏低的体重，再给出具体建议。这个例子说明，即使两个人问的是同一个问题，适合他们的建议也可能不同。涉及身体异常或训练风险时，应向专业人士确认。
+
+[![对话示例 · 结合身体指标回答运动问题](assets/bodyforge/original/response.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/response.png)
+
+*对话示例 · 结合身体指标回答运动问题*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/response.png)
+
+## 社区交流
+
+个人记录能说明自己做了什么，社区则提供了了解别人怎么做的途径。用户可以从热门话题或关键词搜索开始，浏览帖子、发布自己的经验，也可以回到个人中心查找自己发过的内容。
+
+[![社区首页 · 搜索、热门话题和帖子列表](assets/bodyforge/original/community.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/community.png)
+
+*社区首页 · 搜索、热门话题和帖子列表*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/community.png)
+
+开头的那份食堂套餐也出现在一篇帖子里。作者用照片推荐了三食堂的窗口，其他人可以点赞、留言，询问菜品和搭配。保存饮食打卡与发布帖子是两次独立操作，用户可以只记录，也可以另写一条推荐。
+
+[![帖子详情 · 图文分享、点赞与评论](assets/bodyforge/original/share.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/share.png)
+
+*帖子详情 · 图文分享、点赞与评论*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/share.png)
+
+## 如何判断平台有没有帮上忙？
+
+对想长期管理体重的人来说，第一次拍照容易，第二周还愿意回来记录、回看变化更有意义。下一轮产品验证可以从三个问题入手。
+
+| 观察的问题 | 验证方法 |
 | --- | --- |
-| 只想了解这顿饭的热量 | 上传照片，查看总量和分项估算，可以不保存 |
-| 想顺手完成饮食打卡 | 识别时勾选同步保存，省去重新填写记录的步骤 |
-| 想知道最近坚持得怎么样 | 在日历里看打卡日期，在统计页看不同活动的占比 |
-| 想知道下一餐怎么安排 | 向健康助手提问，或去社区看看其他人的食堂搭配 |
+| 拍照有没有省时间？ | 让用户分别用拍照和手动方式记录相同的一餐，比较完成时间和漏记项。 |
+| 用户能否持续记录？ | 按首次打卡日期分组，观察第二周仍有打卡的用户比例，分别查看饮食、运动和睡眠。 |
+| 数据能否帮助用户做决定？ | 请用户看完一周记录后指出一项想调整的习惯，并说明依据。特别留意是否把漏记当成了没做。 |
 
-## 实际体验 · 从午餐到一周回顾
-
-### 01　中午，拍完照就能开始记录
-
-首页把食物识别和健康助手并排放置。有照片就上传，有具体问题就直接问。识别页把「同时保存到饮食打卡记录」放在操作按钮上方，让用户在提交前决定要不要留下记录。
-
-![上传照片及同步保存选项](assets/bodyforge/input.jpg)
-
-<details>
-<summary>查看首页的两个 AI 入口</summary>
-
-![首页常用功能与 AI 服务](assets/bodyforge/entry.jpg)
-
-</details>
-
-### 02　同一张照片，还可以分享给一起吃饭的人
-
-<img src="assets/bodyforge/share.jpg" width="440" alt="社区帖子中的三食堂午餐推荐">
-
-在识别页，用户关心这顿饭大约有多少热量。在社区里，同一张图回答的是同学们更日常的问题。“今天去哪家窗口吃？” 用户可以单独发帖、推荐菜品，其他人可以点赞或评论。饮食打卡和社区发布是两个独立操作。
-
-### 03　晚上，看看今天还漏了什么
-
-运动、饮食和睡眠各有一张状态卡。下面这个示例中，运动和睡眠已记录，饮食还待打卡。用户能直接看到缺的是哪一项。这里展示的是不同功能状态，空白记录不代表当天没有吃饭。
-
-![三类打卡的完成状态与历史入口](assets/bodyforge/tasks.jpg)
-
-### 04　周末，分清“有没有坚持”和“主要记了什么”
-
-日历回答哪几天有记录，分类图回答哪些行为记得更多。比如饮食打卡占比低，下一步可以先检查是不是经常忘记记录午餐。仅凭打卡次数，无法推断用户的营养摄入。
-
-| 按日期回看 | 按类别比较 |
-| --- | --- |
-| ![月度打卡日历](assets/bodyforge/calendar.jpg) | ![打卡类型与社区互动统计](assets/bodyforge/stats.jpg) |
-
-<details>
-<summary>下一餐怎么选？查看 AI 健康助手</summary>
-
-用户可以结合自己的饮食习惯提出更具体的问题，例如“明天还在食堂吃，除了米饭和肉，可以搭配哪些蔬菜？” 助手提供日常饮食与运动建议，不能替代医疗判断。
-
-![AI 健康助手对话入口](assets/bodyforge/assistant.jpg)
-
-</details>
-
-## 产品价值 · 少填十项，什么时候值得多问一句？
-
-拍照能省去逐项搜索的麻烦，但照片记录的是装盘量，用户关心的是实际吃下去的量。回到开头的午餐，按系统给出的估算，如果只吃了一半米饭，其他食物不变，总量就会从 690 降到约 570 千卡。这个差异值得让用户知道。
-
-**下一版建议**　优先让用户调整对总量影响较大的食物。比如点击白米饭，选“半份”或“整份”，即时更新合计。允许跳过，保留估算标记，避免每次拍照都要重新填表。
-
-**怎么判断这一步是否值得做？** 对明确想保存记录的用户，比较现有流程和增加可选份量调整的流程。先看成功保存比例与耗时，再用餐前、餐后称重的样本比较热量估算误差。如果操作更慢而误差改善有限，就只在用户主动展开明细时提供调整入口。
-
-以上份量调整与对照实验为迭代建议，尚无实测结果。
+这些是后续验证计划，当前演示数据不足以判断留存率或体重管理效果。
 
 [下一个项目 · D-MCBA 社交路径智能查找系统 →](./graph.md)
