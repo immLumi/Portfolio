@@ -1,4 +1,9 @@
-# immLumi · 项目作品集
+# immLumi · AI 产品经理求职作品集
+
+| 产品案例 | 关键决策 | 建议验证指标 |
+| --- | --- | --- |
+| [拍照记饮食](./bodyforge.md) | 什么时候需要用户补充份量？ | 记录完成率、热量估算误差 |
+| [社交路径解读](./graph.md) | 如何避免 AI 编造关系？ | 解释可核验率、路径理解正确率 |
 
 [观看 BodyForge 演示 · 5 分 09 秒](https://www.bilibili.com/video/BV14x1Zz6E7V/)　·　[查看 D-MCBA 搜索流程](./graph.md)
 
