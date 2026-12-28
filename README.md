@@ -3,9 +3,9 @@
 | 产品案例 | 关键决策 | 建议验证指标 |
 | --- | --- | --- |
 | [拍照记饮食](./bodyforge.md) | 什么时候需要用户补充份量？ | 记录完成率、热量估算误差 |
-| [社交路径解读](./graph.md) | 如何避免 AI 编造关系？ | 解释可核验率、路径理解正确率 |
+| [社交路径解读](./graph.md) | 如何让用户核对 AI 的理解和推荐？ | 首次搜索完成率、路径理解正确率 |
 
-[观看 BodyForge 演示 · 5 分 09 秒](https://www.bilibili.com/video/BV14x1Zz6E7V/)　·　[查看 D-MCBA 搜索流程](./graph.md)
+[观看 BodyForge 演示 · 5 分 09 秒](https://www.bilibili.com/video/BV14x1Zz6E7V/)　·　[查看 D-MCBA 产品案例](./graph.md)
 
 ## 01　[BodyForge · 智能身材管理平台](./bodyforge.md)
 
@@ -21,4 +21,4 @@
 
 **Python　/　FastAPI　/　Neo4j　/　Celery　/　Redis　/　WebSocket**
 
-[查看路径示例与异步任务设计 →](./graph.md)
+[查看产品案例与 13 张实机截图 →](./graph.md)
