@@ -2,7 +2,7 @@
 
 # BodyForge · 智能身材管理平台
 
-[观看产品演示 · 5 分 09 秒](https://www.bilibili.com/video/BV14x1Zz6E7V/)　·　[每日打卡](#每日打卡)　·　[数据回顾](#数据回顾)　·　[健康助手](#健康助手)　·　[社区交流](#社区交流)
+[观看产品演示 · 5 分 09 秒](https://www.bilibili.com/video/BV14x1Zz6E7V/)　·　[每日打卡](#每日打卡)　·　[数据回顾](#数据回顾)　·　[社区交流](#社区交流)　·　[AI 健康助手](#健康助手)
 
 ## 午休只剩十分钟，你会把餐盘里的十样食物逐个录进去吗？
 
@@ -27,7 +27,8 @@
 | 午餐后 | 怎样把一盘菜记下来，省去逐项输入？ | 拍照识别热量、每日打卡 |
 | 一天结束时 | 今天还有什么没记？明天怎么安排？ | 每日打卡、提醒与推荐 |
 | 周末回顾 | 哪几天有记录？体重离目标还有多远？ | 数据统计 |
-| 准备调整计划时 | 运动怎么安排？食堂里还能怎么搭配？ | AI 健康助手、社区互动 |
+| 想找人一起坚持时 | 谁愿意一起练？食堂里有哪些健康搭配？ | 社区互动 |
+| 准备下周计划时 | 结合我的身体情况和目标，怎么安排饮食和运动？ | AI 健康助手 |
 
 [![平台首页 · 常用功能与 AI 服务](assets/bodyforge/original/home.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/home.png)
 
@@ -91,33 +92,43 @@
 
 *统计详情 · 阶段进度、BMI 参考与体重记录*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/review.png)
 
-## 健康助手
-
-看完数据，用户可能还想知道下一步怎么安排。助手提供健康评估、饮食和运动建议等快捷入口，也支持直接输入问题。侧栏显示当前账号的身体数据，提问前可以先核对资料。
-
-[![健康助手 · 快捷提问和个人资料](assets/bodyforge/original/assistant.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
-
-*健康助手 · 快捷提问和个人资料*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
-
-下面是另一个演示账号的问答。用户提出健康问题，助手结合页面中的身高、体重和 BMI，先提醒用户关注偏低的体重，再给出具体建议。这个例子说明，即使两个人问的是同一个问题，适合他们的建议也可能不同。涉及身体异常或训练风险时，应向专业人士确认。
-
-[![对话示例 · 结合身体指标回答运动问题](assets/bodyforge/original/response.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/response.png)
-
-*对话示例 · 结合身体指标回答运动问题*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/response.png)
-
 ## 社区交流
 
-个人记录能说明自己做了什么，社区则提供了了解别人怎么做的途径。用户可以从热门话题或关键词搜索开始，浏览帖子、发布自己的经验，也可以回到个人中心查找自己发过的内容。
+### 一个人打卡容易乏味，找个伴一起坚持
+
+一个人连续跑了几天，某天犯懒，很容易就停了。换个做法，周一在社区发帖约好“这周一起跑三次”，每次跑完在评论里报个到。到了周五，还有人问一句“今晚要不要一起跑？” 这种相互提醒，也给下一次出门多了个理由。
 
 [![社区首页 · 搜索、热门话题和帖子列表](assets/bodyforge/original/community.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/community.png)
 
 *社区首页 · 搜索、热门话题和帖子列表*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/community.png)
 
-开头的那份食堂套餐也出现在一篇帖子里。作者用照片推荐了三食堂的窗口，其他人可以点赞、留言，询问菜品和搭配。保存饮食打卡与发布帖子是两次独立操作，用户可以只记录，也可以另写一条推荐。
+一起吃得健康也可以从分享一顿饭开始。开头那份套餐又出现在社区里，这次作者推荐了三食堂的窗口。其他同学可以在评论里问哪道菜油少、怎样搭配更合口味，也可以晒出自己的选择。**打卡记录了自己做过什么，社区让大家有机会互相监督、交流经验。**
 
 [![帖子详情 · 图文分享、点赞与评论](assets/bodyforge/original/share.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/share.png)
 
 *帖子详情 · 图文分享、点赞与评论*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/share.png)
+
+## 健康助手
+
+### 同一份健身计划，适合我吗？
+
+看到同伴的训练安排，最自然的问题是“我能跟着练吗？” **BodyForge 的 AI 助手可以直接参考个人中心已有的身高、体重、BMI 和目标体重，给出个性化回答，帮助用户制定饮食和运动计划。** 相比从空白对话开始，用户省去了重复介绍身体情况的步骤，只需补充这次的具体需求。
+
+[![健康助手 · 快捷提问和个人资料](assets/bodyforge/original/assistant.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
+
+*健康助手 · 快捷提问和个人资料*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
+
+例如，用户可以这样问。
+
+> 下周一、三、五晚上各有半小时，平时在食堂吃饭。按我现在的身体情况和目标，帮我安排一周的运动和饮食，周三如果下雨就改成室内训练。
+
+个人资料提供身体状况和目标，用户补充时间、场地和饮食条件。两者结合，助手就能把建议细化到哪天练、练多久、食堂里怎么搭配。计划也可以在对话中继续调整。
+
+下面的实际对话展示了个人资料如何影响回答。演示账号的体重偏低，助手在给出运动建议前，先结合身高、体重和 BMI 提醒用户关注这一情况。上面的周计划是提问示例。涉及身体异常或训练风险时，应向专业人士确认。
+
+[![对话示例 · 结合身体指标回答运动问题](assets/bodyforge/original/response.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/response.png)
+
+*对话示例 · 结合身体指标回答运动问题*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/response.png)
 
 ## 拍照省了多少事？把功能放在一起有用吗？
 
