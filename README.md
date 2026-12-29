@@ -15,7 +15,6 @@
 
 **Java　/　Spring Boot　/　MyBatis　/　JSP**
 
-[![BodyForge 智能身材管理平台首页](./assets/bodyforge/original/home.png)](./bodyforge.md)
 
 ## 02　[D-MCBA · 社交路径智能查找系统](./graph.md)
 
