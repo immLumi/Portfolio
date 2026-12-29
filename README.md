@@ -11,9 +11,10 @@
 
 健身计划定好了，怎样才能坚持到下个月？BodyForge 让用户在同一份日历里回顾运动、饮食和睡眠，找出最难坚持的环节。用户可以在社区找同伴一起练，也可以让 AI 健康助手结合个人健康资料和可用时间，调整下一周的计划。
 
+**Java　/　Spring Boot　/　MyBatis　/　JSP**
+
 [查看完整案例与 11 张原图 →](./bodyforge.md)
 
-**Java　/　Spring Boot　/　MyBatis　/　JSP**
 
 
 ## 02　[D-MCBA · 社交路径智能查找系统](./graph.md)
