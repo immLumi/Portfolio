@@ -58,11 +58,9 @@ graph LR
 ![图 4-3 节点信息](assets/dmcba/03.jpg)
 ![图 4-4 关系信息](assets/dmcba/04.jpg)
 
-放大检查邻近关系，缩小回到全局，再核对红色标记的起点与终点。
+放大检查邻近关系，核对红色标记的起点与终点。
 
 ![图 4-5 放大](assets/dmcba/05.jpg)
-![图 4-6 缩小](assets/dmcba/06.jpg)
-![图 4-7 起终点高亮](assets/dmcba/07.jpg)
 
 </details>
 
