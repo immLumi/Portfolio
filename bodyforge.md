@@ -58,7 +58,7 @@ BodyForge 定位为一个**功能全面、支持个性化计划、容易坚持�
 
 *食物识别 · 上传照片与同步保存选项*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/input.png)
 
-这份套餐估算为 690 千卡，右侧列出了每种食物的份量和热量。照片能看到装盘量，无法判断剩了多少。分项明细可以帮助用户判断估算值与实际摄入的差距。
+这份套餐估算为 690 千卡，右侧列出了每种食物的份量和热量。分项明细可以帮助用户判断估算值与实际摄入的差距。
 
 [![识别结果 · 食物种类、估计份量和热量明细](assets/bodyforge/original/meal.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/meal.png)
 
@@ -97,11 +97,6 @@ BodyForge 定位为一个**功能全面、支持个性化计划、容易坚持�
 ### 同伴的训练计划，适合我吗？
 
 **BodyForge 的 AI 助手可以直接参考个人健康资料。** 身高、体重、BMI 和目标体重已经保存在平台上，用户不必每次从头介绍自己，只需补充这次想解决的问题。
-
-[![健康助手 · 快捷提问和个人资料](assets/bodyforge/original/assistant.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
-
-*健康助手 · 快捷提问和个人资料*　[查看原图](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/assistant.png)
-
 下面的对话来自另一个演示账号。助手结合身高、体重和 BMI，先提醒用户关注体重偏低的情况，再给出运动建议。不同的身体状况会影响建议的方向，涉及身体异常或训练风险时，仍需要向专业人士确认。
 
 [![对话示例 · 结合身体指标回答运动问题](assets/bodyforge/original/response.png)](https://raw.githubusercontent.com/immLumi/Portfolio/main/assets/bodyforge/original/response.png)
